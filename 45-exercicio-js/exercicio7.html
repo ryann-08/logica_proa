@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>divisor</title>
+</head>
+<body>
+    <script>
+        let numero = parseInt(prompt("Digite um número inteiro:"))
+        let divisor = 1
+        let contadorDivisores = 0
+
+    while (divisor <= numero) {
+    contadorDivisores += (numero % divisor === 0) ? 1 : 0
+    divisor++
+}
+
+
+document.write(
+    numero + " " + (contadorDivisores === 2 ? "é primo" : "não é primo")
+)
+    </script>
+</body>
+</html>

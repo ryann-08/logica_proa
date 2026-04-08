@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fibonacci</title>
+</head>
+<body>
+    <script>
+let num = Number(prompt("Digite um número"))
+let a = 0
+let b = 1
+
+document.write(a + "<br>")
+document.write(b + "<br>")
+
+for (let i = a + b; i <= num; i = a + b) {
+  document.write(i + "<br>")
+  a = b
+  b = i
+}
+</script>
+</body>
+</html>

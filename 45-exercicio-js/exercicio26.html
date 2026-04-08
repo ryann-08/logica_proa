@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>soma dos pares</title>
+</head>
+<body>
+    <script>
+    let num = Number(prompt("Digite um número"))
+    let i = 1
+    let soma = 0
+
+do {
+  !(i % 2) && (soma += i)
+  i++
+} 
+while (i <= num)
+
+document.write(soma)
+    </script>
+</body>
+</html>

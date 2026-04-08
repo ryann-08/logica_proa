@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nome de pessoas ate fim</title>
+</head>
+<body>
+    <script>
+
+   let soma = 0
+   let contador = 0
+   let nome = ""
+
+do {
+  nome = prompt("digite o nome ou (fim) para acabar a sequencia")
+  nome !== "fim" && (
+    soma += Number(prompt("Idade")),
+    contador++
+  )
+} 
+while (nome !== "fim")
+
+document.write(contador > 0 ? soma / contador : 0)
+    </script>
+</body>
+</html>

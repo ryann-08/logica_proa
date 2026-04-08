@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>numero primo</title>
+</head>
+<body>
+    <script>
+let num = Number(prompt("Digite um número"))
+let cont = 0
+
+for (let i = 1; i <= num; i++) {
+  for (let j = num % i; j == 0; j++) {
+    cont++
+    break
+  }
+}
+
+for (let k = cont; k == 2; k--) {
+  document.write("É primo")
+}
+
+for (let k = cont; k != 2; k--) {
+  document.write("Não é primo")
+  break
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Divisores</title>
+</head>
+<body>
+    <script>
+let num = Number(prompt("Digite um número"))
+
+for (let i = 1; i <= num; i++) {
+  for (let j = num % i; j == 0; j++) {
+    document.write(i + "<br>")
+    break
+  }
+}
+</script>
+</body>
+</html>

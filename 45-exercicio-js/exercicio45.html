@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nomee idade</title>
+</head>
+<body>
+    <script>
+let soma = 0
+let cont = 0
+let nome = ""
+
+for (nome = prompt("Digite o nome ou (fim) para parar"); nome != "fim"; nome = prompt("Digite o nome ou (fim) para parar")) {
+  let idade = Number(prompt("Digite a idade"))
+  soma = soma + idade
+  cont++
+}
+
+document.write(soma / cont)
+</script>
+</body>
+</html>

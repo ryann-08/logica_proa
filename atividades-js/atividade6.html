@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALUNOS APROVADOS E REPROVADOS</title>
+</head>
+<body>
+    <script>
+      
+    let aprovados = 0
+    let continuar = "SIM"
+
+    while (continuar.toUpperCase() === "SIM") {
+    let nota1 = parseFloat(prompt("Digite a primeira nota:"))
+    let nota2 = parseFloat(prompt("Digite a segunda nota:"))
+    
+    let media = (nota1 + nota2) / 2
+    document.write("Média final: " + media + "<br>")
+
+    if (media >= 9.5) {
+        aprovados++
+    }
+
+    continuar = prompt("Calcular a média de outro aluno? (SIM/NAO)")
+}
+
+    document.write("Quantidade de alunos aprovados: " + aprovados)
+
+
+
+    </script>
+</body>
+</html>
