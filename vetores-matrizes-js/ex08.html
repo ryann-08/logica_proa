@@ -1,0 +1,20 @@
+<script>
+  let num = [];
+  let somaPares = 0;
+  let somaImpares = 0;
+  let contPares = 0;
+  let contImpares = 0;
+  for (let i = 0; i < 5; i++) {
+    let numero = parseInt(prompt("Digite um número: "));
+    num.push(numero);
+    if (numero % 2 === 0) {
+      somaPares = somaPares + numero;
+      contPares = contPares + 1;
+    } else {
+      somaImpares = somaImpares + numero;
+      contImpares = contImpares + 1;
+    }
+  }
+  document.write("Média dos pares: " + somaPares / contPares + "<br>");
+  document.write("Média dos ímpares: " + somaImpares / contImpares);
+</script>

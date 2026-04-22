@@ -1,0 +1,30 @@
+<script>
+  let a = [];
+  let b = [];
+  let resultado = [];
+  for (let i = 0; i < 2; i++) {
+    a[i] = [];
+    for (let j = 0; j < 2; j++) {
+      a[i][j] = parseInt(prompt("Matriz A [" + i + "][" + j + "]: "));
+    }
+  }
+  for (let i = 0; i < 2; i++) {
+    b[i] = [];
+    for (let j = 0; j < 2; j++) {
+      b[i][j] = parseInt(prompt("Matriz B [" + i + "][" + j + "]: "));
+    }
+  }
+  for (let i = 0; i < 2; i++) {
+    resultado[i] = [];
+    for (let j = 0; j < 2; j++) {
+      resultado[i][j] = 0;
+      for (let k = 0; k < 2; k++) {
+        resultado[i][j] = resultado[i][j] + a[i][k] * b[k][j];
+      }
+    }
+  }
+  document.write("Produto A x B: <br>");
+  for (let i = 0; i < 2; i++) {
+    document.write(resultado[i].join(" ") + "<br>");
+  }
+</script>

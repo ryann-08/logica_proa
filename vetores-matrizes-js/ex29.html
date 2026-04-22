@@ -1,0 +1,26 @@
+<script>
+  let matriz = [];
+  for (let i = 0; i < 3; i++) {
+    matriz[i] = [];
+    for (let j = 0; j < 3; j++) {
+      let numero = parseInt(prompt("Elemento [" + i + "][" + j + "]: "));
+      matriz[i][j] = numero;
+    }
+  }
+  let identidade = true;
+  for (let i = 0; i < 3; i++) {
+    for (let j = 0; j < 3; j++) {
+      if (i === j && matriz[i][j] !== 1) {
+        identidade = false;
+      }
+      if (i !== j && matriz[i][j] !== 0) {
+        identidade = false;
+      }
+    }
+  }
+  if (identidade) {
+    document.write("É uma matriz identidade");
+  } else {
+    document.write("Não é uma matriz identidade");
+  }
+</script>

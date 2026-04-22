@@ -1,0 +1,19 @@
+<script>
+  let matriz = [];
+  for (let i = 0; i < 3; i++) {
+    matriz[i] = [];
+    for (let j = 0; j < 3; j++) {
+      let numero = parseInt(prompt("Elemento [" + i + "][" + j + "]: "));
+      matriz[i][j] = numero;
+    }
+  }
+  let maior = matriz[0][0];
+  for (let i = 0; i < 3; i++) {
+    for (let j = 0; j < 3; j++) {
+      if (matriz[i][j] > maior) {
+        maior = matriz[i][j];
+      }
+    }
+  }
+  document.write("Maior valor: " + maior);
+</script>

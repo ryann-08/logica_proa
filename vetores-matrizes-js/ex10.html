@@ -1,0 +1,16 @@
+<script>
+  let num = [];
+  let temZero = false;
+  for (let i = 0; i < 5; i++) {
+    let numero = parseInt(prompt("Digite um número: "));
+    num.push(numero);
+    if (numero === 0) {
+      temZero = true;
+    }
+  }
+  if (temZero) {
+    document.write("Sim, há um número igual a zero");
+  } else {
+    document.write("Não há nenhum número igual a zero");
+  }
+</script>

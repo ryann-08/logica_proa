@@ -1,0 +1,12 @@
+<script>
+  let num = [];
+  let pares = 0;
+  for (let i = 0; i < 5; i++) {
+    let numero = parseInt(prompt("Digite um número: "));
+    num.push(numero);
+    if (numero % 2 === 0) {
+      pares = pares + 1;
+    }
+  }
+  document.write("Quantidade de pares: " + pares);
+</script>

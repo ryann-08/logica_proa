@@ -1,0 +1,14 @@
+<script>
+  let matriz = [];
+  let soma = 0;
+  for (let i = 0; i < 4; i++) {
+    matriz[i] = [];
+    for (let j = 0; j < 4; j++) {
+      let numero = parseInt(prompt("Elemento [" + i + "][" + j + "]: "));
+      matriz[i][j] = numero;
+      soma = soma + numero;
+    }
+  }
+  let media = soma / 16;
+  document.write("Média aritmética: " + media);
+</script>

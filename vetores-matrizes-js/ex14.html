@@ -1,0 +1,13 @@
+<script>
+  let num = [];
+  for (let i = 0; i < 7; i++) {
+    let numero = parseInt(prompt("Digite um número: "));
+    num.push(numero);
+  }
+  document.write("Números pares: ");
+  for (let i = 0; i < num.length; i++) {
+    if (num[i] % 2 === 0) {
+      document.write(num[i] + " ");
+    }
+  }
+</script>

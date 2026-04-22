@@ -1,0 +1,16 @@
+<script>
+  let num = [];
+  let somaPositivos = 0;
+  let somaNegativos = 0;
+  for (let i = 0; i < 10; i++) {
+    let numero = parseInt(prompt("Digite um número: "));
+    num.push(numero);
+    if (numero > 0) {
+      somaPositivos = somaPositivos + numero;
+    } else if (numero < 0) {
+      somaNegativos = somaNegativos + numero;
+    }
+  }
+  document.write("Soma dos positivos: " + somaPositivos + "<br>");
+  document.write("Soma dos negativos: " + somaNegativos);
+</script>

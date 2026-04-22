@@ -1,0 +1,23 @@
+<script>
+  let a = [];
+  let b = [];
+  for (let i = 0; i < 2; i++) {
+    a[i] = [];
+    for (let j = 0; j < 2; j++) {
+      a[i][j] = parseInt(prompt("Matriz A [" + i + "][" + j + "]: "));
+    }
+  }
+  for (let i = 0; i < 2; i++) {
+    b[i] = [];
+    for (let j = 0; j < 2; j++) {
+      b[i][j] = parseInt(prompt("Matriz B [" + i + "][" + j + "]: "));
+    }
+  }
+  document.write("Soma das matrizes: <br>");
+  for (let i = 0; i < 2; i++) {
+    for (let j = 0; j < 2; j++) {
+      document.write(a[i][j] + b[i][j] + " ");
+    }
+    document.write("<br>");
+  }
+</script>

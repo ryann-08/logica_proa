@@ -1,0 +1,17 @@
+<script>
+  let matriz = [];
+  for (let i = 0; i < 4; i++) {
+    matriz[i] = [];
+    for (let j = 0; j < 4; j++) {
+      let numero = parseInt(prompt("Elemento [" + i + "][" + j + "]: "));
+      matriz[i][j] = numero;
+    }
+  }
+  for (let j = 0; j < 4; j++) {
+    let soma = 0;
+    for (let i = 0; i < 4; i++) {
+      soma = soma + matriz[i][j];
+    }
+    document.write("Soma da coluna " + (j + 1) + ": " + soma + "<br>");
+  }
+</script>

@@ -1,0 +1,17 @@
+<script>
+  let nomes = [];
+  for (let i = 0; i < 5; i++) {
+    let nome = prompt("Digite um nome: ");
+    nomes.push(nome);
+  }
+  for (let i = 0; i < nomes.length - 1; i++) {
+    for (let j = 0; j < nomes.length - 1 - i; j++) {
+      if (nomes[j] > nomes[j + 1]) {
+        let temp = nomes[j];
+        nomes[j] = nomes[j + 1];
+        nomes[j + 1] = temp;
+      }
+    }
+  }
+  document.write("Ordem alfabética: " + nomes.join(", "));
+</script>

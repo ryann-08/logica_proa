@@ -1,0 +1,17 @@
+<script>
+  let num = [];
+  for (let i = 0; i < 10; i++) {
+    let numero = parseInt(prompt("Digite um número: "));
+    num.push(numero);
+  }
+  for (let i = 0; i < num.length - 1; i++) {
+    for (let j = 0; j < num.length - 1 - i; j++) {
+      if (num[j] > num[j + 1]) {
+        let temp = num[j];
+        num[j] = num[j + 1];
+        num[j + 1] = temp;
+      }
+    }
+  }
+  document.write("Ordem crescente: " + num.join(" "));
+</script>

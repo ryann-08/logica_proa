@@ -1,0 +1,13 @@
+<script>
+  let matriz = [];
+  let soma = 0;
+  for (let i = 0; i < 2; i++) {
+    matriz[i] = [];
+    for (let j = 0; j < 2; j++) {
+      let numero = parseInt(prompt("Elemento [" + i + "][" + j + "]: "));
+      matriz[i][j] = numero;
+      soma = soma + numero;
+    }
+  }
+  document.write("Soma de todos os elementos: " + soma);
+</script>
